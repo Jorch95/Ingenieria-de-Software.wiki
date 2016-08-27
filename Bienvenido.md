@@ -4,9 +4,9 @@ Bienvenido al repositorio del grupo "Ingenieros"
 
 ##Integrantes
 
-Jorge
-Agus
-Nahuel
+* Jorge
+*Agus
+*Nahuel
 
 ## Secciones
 
