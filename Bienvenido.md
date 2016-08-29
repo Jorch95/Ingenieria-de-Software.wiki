@@ -6,7 +6,7 @@ Bienvenido al repositorio del grupo "Ingenieros"
 
 * Jorge
 * Agus
-* Nahuel
+* Nahuel Ternouski (unlp93nahuelter@gmail.com)
 
 ## Secciones
 
