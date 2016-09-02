@@ -1,6 +1,6 @@
 # Bienvenido al reposirorio de Ingenieria de Software
 
-### Acá se mantendrá actualizada la información de los roles de los integrantes, así como pautas generales del trabajo que se esté llevando a cabo. 
+### En esta página se mantendrá actualizada la información de los roles de los integrantes, así como pautas generales del trabajo que se esté llevando a cabo. 
 
 # Integrantes y roles:
 
