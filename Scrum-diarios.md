@@ -30,5 +30,7 @@ Hoy se hará los items faltantes de la eliminación de logros.
 ### Día 15/11
 Ayer se empezó a investigar las formas de pago y como gestionar las compras. Por cuestiones de complejidad no se validaran los datos con los bancos. Hoy se creara algunas vistas.
 
- 
+### Día 17/11
+Ayer se agrego mas funcionalidades de logros. Hoy se terminó el modulo de pagos y se empezó a hacer los filtros de búsqueda para los favores, se tuvo problema con el formulario y la búsqueda acotada para la descripción.
 
+### Día 18/11
