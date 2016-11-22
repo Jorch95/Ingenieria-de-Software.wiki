@@ -39,11 +39,11 @@ Ayer se terminó el modulo de pagos. Se tuvo problema con la validación de los 
 ### Día 19/11
 Hoy se retoco la lista de favores. Hoy se sigue perfeccionando los filtros y búsqueda para satisfacer lo requerido.
 
-### 20/11
+### Día 20/11
 Ayer se termino los filtros y búsquedas en la lista de favores. Se tubo problema con los pasajes de parámetros en rails y en formularos que no tienen un modelo definido. Hoy se empieza a hacer la sustitución de paginas de error en otra rama para no alterar el funcionamiento de desarrollo.
 
-### 21/11
+### Día 21/11
 Ayer se tuvo problema con mostrar los errores de Rails, luego fueron solucionados. Hoy se empieza con el modulo de favores en este sprint.
 
-### 22/11
+### Día 22/11
 Ayer se termina el modulo de errores y se actualizo la parte visual de algunos elementos de la aplicación.
