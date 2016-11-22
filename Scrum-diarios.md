@@ -31,6 +31,19 @@ Hoy se hará los items faltantes de la eliminación de logros.
 Ayer se empezó a investigar las formas de pago y como gestionar las compras. Por cuestiones de complejidad no se validaran los datos con los bancos. Hoy se creara algunas vistas.
 
 ### Día 17/11
-Ayer se agrego mas funcionalidades de logros. Hoy se terminó el modulo de pagos y se empezó a hacer los filtros de búsqueda para los favores, se tuvo problema con el formulario y la búsqueda acotada para la descripción.
+Ayer se agrego mas funcionalidades de logros. Se empezará a hacer los filtros de búsqueda para los favores, se tuvo problema con el formulario y la búsqueda acotada para la descripción.
 
 ### Día 18/11
+Ayer se terminó el modulo de pagos. Se tuvo problema con la validación de los pagos junto con la de validar la tarjeta.
+
+### Día 19/11
+Hoy se retoco la lista de favores. Hoy se sigue perfeccionando los filtros y búsqueda para satisfacer lo requerido.
+
+### 20/11
+Ayer se termino los filtros y búsquedas en la lista de favores. Se tubo problema con los pasajes de parámetros en rails y en formularos que no tienen un modelo definido. Hoy se empieza a hacer la sustitución de paginas de error en otra rama para no alterar el funcionamiento de desarrollo.
+
+### 21/11
+Ayer se tuvo problema con mostrar los errores de Rails, luego fueron solucionados. Hoy se empieza con el modulo de favores en este sprint.
+
+### 22/11
+Ayer se termina el modulo de errores y se actualizo la parte visual de algunos elementos de la aplicación.
