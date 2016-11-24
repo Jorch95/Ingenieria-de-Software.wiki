@@ -47,3 +47,9 @@ Ayer se tuvo problema con mostrar los errores de Rails, luego fueron solucionado
 
 ### Día 22/11
 Ayer se termina el modulo de errores y se actualizo la parte visual de algunos elementos de la aplicación.
+
+### Día 23/11
+Se realizan historias de favores, se tuvieron problemas con las validaciones de usuarios con respecto a los favores. Se empezó a realizar el FAQ (Frequently Asked Questions). Hoy se realiza la logia de la baja lógica de favores, se prueba algunas funcionalidades desarrolladas en el sprint 2 en heroku, se realizan mejoras visuales de los favores.
+
+### Día 24/11 (POR EL MOMENTO)
+Se termino la historia de solicitudes y se empezó a realizar el contacto entre un usuario hacia los admin de la pagina.
