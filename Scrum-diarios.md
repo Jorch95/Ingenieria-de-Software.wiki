@@ -60,7 +60,7 @@ Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (ta
 ## Sprint 3
 
 ### Día 26/11
-
+Usando planning poker se puntúan las nuevas historias de usuario para el buen desarrollo del sprint 3
 ### Día 27/11
 
 ### Día 28/11
@@ -70,16 +70,20 @@ Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (ta
 ### Día 30/11
 
 ### Día 01/12
-
+Se editaron los filtros de favores, el cual esta finalizado. Se editó el seed porque se cambiaron las tarjetas permitidas.
 ### Día 02/12
-
+Mejora de la vista en los títulos de la página. Cambio del módulo de editar la tarjeta de crédito en la página de compras.
 ### Día 03/12
+Se corrijen errores, tales como que el administrados no pueda borrar su cuenta.
 
 ### Día 04/12
+Se realizan las validaciones correspondientes a la historia de crear favores que había quedado rechazada del sprint anterior e historia responder completada.
 
 ### Día 05/12
+Se crea el módulo de notificaciones, que avisan de algún tipo de acción relevante para el usuario, y el correcto direccionamiento a partir de las notificaciones a las vistas correspondintes que necesiten atención.
 
 ### Día 06/12
+Se van terminando de arreglar los errores encontrados para un buen funcionamiento de la página para su posterior entrega. Se agregan las historias de ranking de usuarios y análisis de pagos.
 
 ### Día 07/12
 Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (). Hoy se entregó la demo, se hizo la charla retrospectiva del equipo en cuanto al proyecto y se marcan detalles para la conclusion del mismo.
