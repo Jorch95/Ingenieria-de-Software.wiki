@@ -60,15 +60,15 @@ Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (ta
 ## Sprint 3
 
 ### Día 26/11
-Usando planning poker se puntúan las nuevas historias de usuario para el buen desarrollo del sprint 3
+Usando planning poker se puntúan las nuevas historias de usuario para el buen desarrollo del sprint 3.
 ### Día 27/11
-
+Se divide el trabajo de las nuevas historias para mejorar la organización del sprint.
 ### Día 28/11
-
+Se resuelven la mayoría de los errores de las historias que no fueron aceptadas en el sprint anterior.
 ### Día 29/11
-
+Descanso y planteamiento de las historias que hay que tener finalizadas para este sprint.
 ### Día 30/11
-
+Arreglo de las páginas de error, sólo para la parte producción.
 ### Día 01/12
 Se editaron los filtros de favores, el cual esta finalizado. Se editó el seed porque se cambiaron las tarjetas permitidas.
 ### Día 02/12
