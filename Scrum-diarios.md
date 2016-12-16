@@ -59,4 +59,29 @@ Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (ta
 
 ## Sprint 3
 
+### Día 26/11
+
+### Día 27/11
+
+### Día 28/11
+
+### Día 29/11
+
+### Día 30/11
+
+### Día 01/12
+
+### Día 02/12
+
+### Día 03/12
+
+### Día 04/12
+
+### Día 05/12
+
+### Día 06/12
+
+### Día 07/12
+Ayer se corrige Los ultimas funcionalidades para que este listo para la demo (). Hoy se entregó la demo, se hizo la charla retrospectiva del equipo en cuanto al proyecto y se marcan detalles para la conclusion del mismo.
+
 
